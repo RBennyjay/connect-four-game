@@ -1,0 +1,328 @@
+div {
+    position: relative;
+}
+
+nav {
+    top: 4em;
+    width: 30em;
+    display: inline-flex;
+    flex-direction: row;
+    margin-left: 10px;
+}
+
+nav span {
+    width: 4em;
+    text-align: center;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+div.board {
+    margin-top: 1em;
+    flex-wrap: wrap;
+    width: 30em;
+    height: 24em;
+    overflow: hidden;
+    display: inline-flex;
+    flex-direction: row;
+    z-index: -5;
+    row-gap: 0;
+    pointer-events: none;
+    border-left: 10px solid var(--board-bg);
+}
+
+span.container {
+    width: 4em;
+    height: 4em;
+    margin: 0;
+    padding: 4px;
+    overflow: hidden;
+    background-color: transparent;
+    position: relative;
+    z-index: -2;
+    pointer-events: none;
+}
+
+.container span {
+    width: 3.5em;
+    height: 3.5em;
+    border-radius: 50%;
+    box-shadow: 0 0 0 3em var(--board-bg);
+    left: 4px;    
+    top: 4px;    
+    position: absolute;
+    display: block;
+    z-index: 5;
+    pointer-events: none;
+}
+
+.player1,
+.player2 {
+    width: 3.5em;    
+    height: 3.5em;
+    border-radius: 50%;
+    left: 4px;  
+    position: absolute;
+    display: block;
+    z-index: 1;   
+    pointer-events: none;
+}
+
+.player1 {
+    background-color: var(--player1);
+    animation-timing-function: cubic-bezier(.5, .05, 1, .5);
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+   
+}
+
+.player2 {
+    background-color: var(--player2);
+    animation-timing-function: cubic-bezier(.5, .05, 1, .5);
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;    
+}
+
+
+.col0 {
+    left: calc(0em + 4px);
+}
+
+.col1 {
+    left: calc(4em + 4px);
+}
+
+.col2 {
+    left: calc(8em + 4px);
+}
+
+.col3 {
+    left: calc(12em + 4px);
+}
+
+.col4 {
+    left: calc(16em + 4px);
+}
+
+.col5 {
+    left: calc(20em + 4px);
+}
+
+.col6 {
+    left: calc(24em + 4px);
+}
+
+.drop1 {
+    animation-duration: 1s;
+    animation-name: drop1;
+}
+
+.drop2 {
+    animation-duration: 1.5s;
+    animation-name: drop2;
+}
+
+.drop3 {
+    animation-duration: 1.6s;
+    animation-name: drop3;
+}
+
+.drop4 {
+    animation-duration: 1.7s;
+    animation-name: drop4;
+}
+
+.drop5 {
+    animation-duration: 1.8s;
+    animation-name: drop5;
+}
+
+.drop6 {
+    animation-duration: 1.9s;
+    animation-name: drop6;
+}
+
+
+@keyframes drop1 {
+
+    100%,
+    75%,
+    90%,
+    97% {
+        transform: translateY(0.25em);
+    }
+
+    80% {
+        transform: translateY(.1em);
+    }
+
+    95% {
+        transform: translateY(.2em);
+    }
+
+    99% {
+        transform: translateY(.23em);
+    }
+}
+
+@keyframes drop2 {
+
+    100%,
+    75%,
+    90%,
+    97% {
+        transform: translateY(4.25em);
+    }
+
+    80% {
+        transform: translateY(3.8em);
+    }
+
+    95% {
+        transform: translateY(4.1em);
+    }
+
+    99% {
+        transform: translateY(4.2em);
+    }
+}
+
+@keyframes drop3 {
+
+    100%,
+    75%,
+    90%,
+    97% {
+        transform: translateY(8.25em);
+    }
+
+    80% {
+        transform: translateY(7.2em);
+    }
+
+    95% {
+        transform: translateY(8.1em);
+    }
+
+    99% {
+        transform: translateY(8.2em);
+    }
+}
+
+@keyframes drop4 {
+
+    100%,
+    75%,
+    90%,
+    97% {
+        transform: translateY(12.25em);
+    }
+
+    80% {
+        transform: translateY(10.6em);
+    }
+
+    95% {
+        transform: translateY(12.1em);
+    }
+
+    99% {
+        transform: translateY(12.2em);
+    }
+}
+
+@keyframes drop5 {
+
+    100%,
+    75%,
+    90%,
+    97% {
+        transform: translateY(16.25em);
+    }
+
+    80% {
+        transform: translateY(14em);
+    }
+
+    95% {
+        transform: translateY(16.1em);
+    }
+
+    99% {
+        transform: translateY(16.2em);
+    }
+}
+
+@keyframes drop6 {
+
+    100%,
+    75%,
+    90%,
+    97% {
+        transform: translateY(20.25em);
+    }
+
+    80% {
+        transform: translateY(17.4em);
+    }
+
+    95% {
+        transform: translateY(19.4em);
+    }
+
+    99% {
+        transform: translateY(20.2em);
+    }
+}
+
+/* New Addition */
+
+.game-layout {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.moves-panel {
+    width: 12em;
+    background: #f8f8f8;
+    border: 1px solid #ddd;
+    padding: 0.5em;
+    font-size: 0.9rem;
+}
+
+.moves-panel h3 {
+    margin-top: 0;
+    font-size: 1rem;
+}
+
+
+.game-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.board-area {
+    flex-shrink: 0;
+}
+
+.game-wrapper {
+    position: relative;
+    width: 30em;  
+}
+
+.moves-panel {
+    position: absolute;
+    top: 0;
+    left: calc(100% + 1rem);  
+    width: 16em;
+    background: #f8f8f8;
+    border: 1px solid #ddd;
+    padding: 0.5em;
+    font-size: 0.9rem;
+}
+
+.moves-panel li {
+    white-space: nowrap;
+}

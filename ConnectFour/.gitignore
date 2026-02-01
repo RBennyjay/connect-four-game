@@ -1,0 +1,35 @@
+# Build Folders
+bin/
+obj/
+out/
+
+# Visual Studio / Rider / VSCode files
+.vs/
+.vscode/
+*.user
+*.suo
+*.userprefs
+*.sln.docstates
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+
+# ASP.NET / Blazor / web files
+wwwroot/lib/
+
+# Publish outputs
+publish/
+*.publishsettings
+*.deploy.cmd
+*.appx
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+
+# OS generated files
+.DS_Store
+Thumbs.db
